@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Login | Signup Animation</title>
+  <link rel="stylesheet" href="frontend.css"/>
+</head>
+<body>
+  <div class="container" id="container">
+    <!-- Sign Up Panel -->
+    <div class="form-container sign-up-container">
+      <form action="#">
+        <h1>Register</h1>
+        <input type="text" placeholder="Username" />
+        <input type="email" placeholder="Email" />
+        <input type="password" placeholder="Password" />
+        <button>Register</button>
+        <p>Already have an account? <a href="#" id="signIn">Sign In</a></p>
+      </form>
+    </div>
+
+    <!-- Sign In Panel -->
+    <div class="form-container sign-in-container">
+      <form action="#">
+        <font color="#ff512f"><h1>LOGIN</h1></font>
+        <input type="text" placeholder="Username" />
+        <input type="password" placeholder="Password" />
+        <button>Login</button>
+        <font color="black"><p>Don't have an account? <a href="#" id="signUp">Sign Up</a></p></font>
+      </form>
+    </div>
+
+    <!-- Overlay -->
+    <div class="overlay-container">
+      <div class="overlay">
+        <div class="overlay-panel overlay-left">
+          <h2>Welcome!</h2>
+          <center>
+            <p>/t fff.....If you need any assistance, feel free to reach out...</p>
+          </center>
+        </div>
+        <div class="overlay-panel overlay-right">
+          <h2>Welcome Back!</h2>
+          <p>We're happy to have you again. If you need anything, we're here to help.</p>  
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="frontend.js"></script>
+</body>
+</html>
